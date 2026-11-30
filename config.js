@@ -65,6 +65,19 @@ window.BRANDUP_CONFIG = {
       videoPosterFr: "assets/video-webdev-poster-fr.jpg",
       detailsUrl: "https://app.notion.com/p/421c91a9271381f6aa72d987159c24dd",
       detailsUrlFr: "https://app.notion.com/p/421c91a92713813ba4bdddc6243c3683"
+    },
+    cm: {
+      siteVerrouille: true,  // false = tunnel community manager public
+      tallyContactId: "o9GPkP",
+      tallyContactIdFr: "EqWRN4",
+      tallyCandidatureId: "",    // à venir : questionnaire CM en cours de validation
+      tallyCandidatureIdFr: "",
+      videoUrl: "",              // à venir : vidéo de Joanna
+      videoPoster: "",
+      videoUrlFr: "",
+      videoPosterFr: "",
+      detailsUrl: "https://app.notion.com/p/428c91a9271381e2a026e4b4444b70f7",
+      detailsUrlFr: "https://app.notion.com/p/428c91a927138169a46edd3770e1f045"
     }
   },
 

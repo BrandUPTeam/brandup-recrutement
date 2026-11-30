@@ -378,5 +378,85 @@ window.TEXTES_METIERS = {
         sousTitre: "Pas besoin de réponses parfaites : sois précis·e et sois toi-même. Prépare les liens vers tes sites en ligne."
       }
     }
+  },
+  /* ======================= COMMUNITY MANAGER ======================= */
+  cm: {
+    en: {
+      bandeau: { titre: "Freelance application — Community Manager" },
+      page1: {
+        titreDebut: "Turn brands into content people love with ",
+        badges: ["100% remote", "Monthly fee per client", "No client hunting"]
+      },
+      page2: {
+        blocs: [
+          { titre: "What we offer", puces: [
+            "Real clients — entrepreneurs, SMEs and growing brands. Brand.UP brings the clients and handles the relationship.",
+            "No client management: you focus on content and community, we handle quotes, follow-up and feedback.",
+            "A fixed monthly fee per client, agreed before the start; one-off projects are quoted separately.",
+            "A team around you: a Creative & Strategy Director for the brand, an execution team for ads and SEO.",
+            "100% remote: your hours, your methods, your tools.",
+            "Room to grow: more accounts and bigger projects after your first successful months."
+          ]},
+          { titre: "Your missions", puces: [
+            "Build the social media strategy: editorial line, content pillars, formats and posting rhythm.",
+            "Prepare a monthly editorial calendar, approved before publishing.",
+            "Create the content: visuals, carousels, Reels / TikTok and captions — with the client’s footage or footage you shoot.",
+            "Publish on time on Instagram, Facebook, LinkedIn, TikTok and YouTube, and engage the community.",
+            "Send a clear monthly report with results and recommendations."
+          ]},
+          { titre: "What you bring", puces: [
+            "At least 2 managed accounts to show, with content examples and results.",
+            "Strong command of Instagram, Facebook, LinkedIn, TikTok and YouTube — other platforms are a plus.",
+            "Visual and short-video skills: Canva, Figma or Adobe, CapCut or Premiere.",
+            "Consistency, the right tone with the community and clear communication.",
+            "A self-employed status to invoice."
+          ]}
+        ]
+      },
+      page3: {
+        titre: "Show us the accounts you grow",
+        sousTitre: "No need for perfect answers — be precise and be yourself. Have the links to the accounts you manage ready.",
+        duree: "About 15 to 20 minutes"
+      }
+    },
+
+    fr: {
+      bandeau: { titre: "Candidature freelance — Community manager" },
+      page1: {
+        titreDebut: "Transforme des marques en contenus qu’on adore avec ",
+        badges: ["100 % remote", "Forfait mensuel par client", "Zéro prospection"]
+      },
+      page2: {
+        blocs: [
+          { titre: "Ce qu’on t’offre", puces: [
+            "De vrais clients : entrepreneurs, PME et marques en croissance. Brand.UP apporte les clients et gère la relation.",
+            "Zéro gestion client : tu te concentres sur le contenu et la communauté, on s’occupe des devis, du suivi et des retours.",
+            "Un forfait mensuel par client, annoncé avant le démarrage ; les projets ponctuels sont chiffrés à part.",
+            "Une équipe autour de toi : une Directrice Création & Stratégie pour la marque, une équipe d’exécution pour les ads et le SEO.",
+            "100 % à distance : tes horaires, tes méthodes, tes outils.",
+            "De la place pour évoluer : plus de comptes et des projets plus importants après tes premiers mois réussis."
+          ]},
+          { titre: "Tes missions", puces: [
+            "Construire la stratégie social media : ligne éditoriale, piliers de contenu, formats et rythme de publication.",
+            "Préparer un calendrier éditorial mensuel, validé avant publication.",
+            "Créer les contenus : visuels, carrousels, Reels / TikTok et légendes — avec les images du client ou celles que tu tournes.",
+            "Publier à l’heure sur Instagram, Facebook, LinkedIn, TikTok et YouTube, et animer la communauté.",
+            "Envoyer un reporting mensuel clair, avec les résultats et des recommandations."
+          ]},
+          { titre: "Ce que tu apportes", puces: [
+            "Au moins 2 comptes gérés à montrer, avec des exemples de contenus et de résultats.",
+            "Une très bonne maîtrise d’Instagram, Facebook, LinkedIn, TikTok et YouTube — les autres plateformes sont un plus.",
+            "Des compétences en visuel et en vidéo courte : Canva, Figma ou Adobe, CapCut ou Premiere.",
+            "De la régularité, un ton juste avec la communauté et une communication claire.",
+            "Un statut indépendant pour facturer."
+          ]}
+        ]
+      },
+      page3: {
+        titre: "Montre-nous les comptes que tu fais grandir",
+        sousTitre: "Pas besoin de réponses parfaites : sois précis·e et sois toi-même. Prépare les liens vers les comptes que tu gères.",
+        duree: "Environ 15 à 20 minutes"
+      }
+    }
   }
 };
