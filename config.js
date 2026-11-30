@@ -70,8 +70,8 @@ window.BRANDUP_CONFIG = {
       siteVerrouille: true,  // false = tunnel community manager public
       tallyContactId: "o9GPkP",
       tallyContactIdFr: "EqWRN4",
-      tallyCandidatureId: "",    // à venir : questionnaire CM en cours de validation
-      tallyCandidatureIdFr: "",
+      tallyCandidatureId: "OQG6G8",
+      tallyCandidatureIdFr: "jePjPx",
       videoUrl: "",              // à venir : vidéo de Joanna
       videoPoster: "",
       videoUrlFr: "",
