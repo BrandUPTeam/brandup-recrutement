@@ -74,8 +74,8 @@ window.BRANDUP_CONFIG = {
       tallyCandidatureIdFr: "jePjPx",
       videoUrl: "assets/video-cm.mp4",
       videoPoster: "assets/video-cm-poster.jpg",
-      videoUrlFr: "assets/video-cm.mp4",       // provisoire : version anglaise en attendant la version sous-titrée FR
-      videoPosterFr: "assets/video-cm-poster.jpg",
+      videoUrlFr: "assets/video-cm-fr.mp4",
+      videoPosterFr: "assets/video-cm-poster-fr.jpg",
       detailsUrl: "https://app.notion.com/p/428c91a9271381e2a026e4b4444b70f7",
       detailsUrlFr: "https://app.notion.com/p/428c91a927138169a46edd3770e1f045"
     }
